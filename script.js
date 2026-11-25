@@ -103,7 +103,7 @@ const translations = {
         navSkills: "უნარები / ტექნოლოგიები",
         navProjects: "პროექტები",
         introTitle: "<span class=\"intro-role intro-role-accent\">QA ავტომატიზაციის ინჟინერი</span><span class=\"intro-separator\" aria-hidden=\"true\">·</span><span class=\"intro-role intro-role-accent\">Full-Stack გამოცდილებით</span>",
-        introLead: "პროგრამირება full-stack დეველოპმენტით დავიწყე, ამიტომ ვიცი, როგორ მუშაობს კოდი და სად შეიძლება გაფუჭდეს. ახლა ვწერ ავტომატიზებულ ტესტებს, რომლებიც პრობლემებს მომხმარებლამდე ავლენს.",
+        introLead: "ვქმნი full-stack აპლიკაციებს და ვწერ ავტომატიზებულ ტესტებს: დეველოპმენტსა და ტესტირებას ვაერთიანებ, რომ ხარვეზები ადრევე აღმოვაჩინო და პროგრამა მომხმარებლებისთვის უფრო საიმედო გავხადო.",
         portraitAlt: "ჩემი პორტრეტი",
         introCta: "დაინტერესებული ვარ სტაჟირებით ან Junior პოზიციით —",
         cvDownload: "ჩამოტვირთე ჩემი CV",
