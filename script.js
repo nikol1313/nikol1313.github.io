@@ -20,7 +20,7 @@ const translations = {
         navSkills: "Skills / Technologies",
         navProjects: "Projects",
         introTitle: "<span class=\"intro-role intro-role-accent\">QA Automation Engineer</span><span class=\"intro-separator\" aria-hidden=\"true\">·</span><span class=\"intro-role intro-role-accent\">Full-Stack Background</span>",
-        introLead: "I started as a full-stack developer, so I know how code works and where it breaks. Now I write automated tests that catch problems before users do.",
+        introLead: "I build full-stack applications and write automated tests, combining development and testing to catch bugs early and make software more reliable for users.",
         portraitAlt: "Portrait of Nikusha Avsajanishvili",
         introCta: "Interested in an internship or junior role —",
         cvDownload: "download my CV",
