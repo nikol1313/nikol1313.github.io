@@ -397,9 +397,9 @@
                             <ul class="project-highlights">
                                 <li data-i18n="projectAltexHighlight1">Redesigned the portal’s dashboard, timetable, grades, finances and other pages to make them easier to use.</li>
                                 <li data-i18n="projectAltexHighlight2">Built a Chrome extension that changes the portal’s design without changing its original functionality.</li>
-                                <li data-i18n="projectAltexHighlight3">A Manifest V3 extension injects CSS and content scripts that restyle the dashboard, timetable, grades, finances, registration and login pages. It only reads what the portal already shows and sends nothing anywhere else.</li>
-                                <li data-i18n="projectAltexHighlight4">The Android app loads the portal in a WebView and injects the same extension code, built straight from manifest.json, so there is one codebase to test. GitHub Actions builds an APK on every push and publishes a signed one to GitHub Releases on a version tag.</li>
-                                <li data-i18n="projectAltexHighlight5">Playwright tests inject the extension into fake portal pages, so no real student account is needed. They check the login page, grade and counter tagging, labels for icon-only buttons, the exam countdown with a frozen clock (before, during and after an exam period), and that no request leaves the portal’s host.</li>
+                                <li data-i18n="projectAltexHighlight3">Created an Android app that uses the same code as the extension.</li>
+                                <li data-i18n="projectAltexHighlight4">Tested the app on desktop and Android, fixing layout, dark-theme and navigation problems.</li>
+                                <li data-i18n="projectAltexHighlight5">Wrote automated tests with Playwright to check important features and catch bugs.</li>
                             </ul>
                             </div>
                         </details>
